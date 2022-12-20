@@ -64,7 +64,7 @@
 
 * As a logged-in user or logged-out user, I can view how many likes a post has so I can see if it is a popular post.
 
-### Delete like
+### Delete a like
 
 * As a logged-in user, I can remove my "like" from a post so that if I change my mind about it I can remove my contribution to its popularity.
 
