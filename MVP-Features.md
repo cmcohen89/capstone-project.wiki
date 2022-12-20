@@ -2,14 +2,12 @@
 
 ### Posts: CRUD
 
-### Post Images: CRUD
-
 ### Comments: CRUD
 
 ### Likes: CRD
 
-# Bonus Features
+### Followers: CRD
 
-### Friends: CRD
+# Bonus Features
 
 ### Messaging/Chat: CR
