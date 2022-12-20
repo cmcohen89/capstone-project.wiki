@@ -11,3 +11,5 @@
 # Bonus Features
 
 ### Messaging/Chat: CR
+
+### WebSocket.io
