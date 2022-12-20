@@ -84,10 +84,10 @@
 
 ## Messaging/Chat
 
-## Start a new chat
+### Start a new chat
 
 * As a logged-in user, I can begin a private live chat with another user so that I can communicate with them directly and privately.
 
-## Read chat messages
+### Read chat messages
 
 * As a logged-in user, I can read all the messages I've sent or I've been sent so I can keep track of different conversations.
